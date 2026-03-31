@@ -1,0 +1,7 @@
+1001	dev001	ahmet	Finance	South-109
+1002	dev002	mehmet	Marketing	East-170
+1003	dev003	ayse	Sales	East-320
+1004	dev004	fatma	Information Technology	West-101
+1005	dev005	can	Finance	East-210
+1006	dev006	zeynep	Sales	South-120
+1007	dev007	ali	Marketing	East-305
